@@ -38,3 +38,8 @@ desktop.ini
 # Test files
 test_*
 *_test.*
+
+# Local team / client lists — never commit real names
+fipperdybibberdy/dist/
+fipperd_generator/**/extracted_teams.json
+fipperd_generator/**/fipperd_settings.json
