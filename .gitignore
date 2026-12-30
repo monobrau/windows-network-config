@@ -43,3 +43,10 @@ test_*
 fipperdybibberdy/dist/
 fipperd_generator/**/extracted_teams.json
 fipperd_generator/**/fipperd_settings.json
+
+# PyInstaller build output (build artifacts embed local paths; bundled exe/zip can embed data files)
+build/
+dist/
+*.exe
+__pycache__/
+*.pyc
